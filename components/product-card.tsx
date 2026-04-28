@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Heart, ShoppingBag } from "lucide-react";
+import { Heart, ShoppingBag, Check } from "lucide-react";
 import { useState } from "react";
+import { useCart } from "@/lib/cart-context";
 
 interface Product {
   id: string;
@@ -20,6 +21,8 @@ interface ProductCardProps {
 export function ProductCard({ product }: ProductCardProps) {
   const [isLiked, setIsLiked] = useState(false);
   const [imageError, setImageError] = useState(false);
+  const [addedToCart, setAddedToCart] = useState(false);
+  const { addItem } = useCart();
 
   // Parse images from JSON
   const images = product.images ? JSON.parse(product.images) : [];
@@ -27,6 +30,22 @@ export function ProductCard({ product }: ProductCardProps) {
 
   // Create slug from asin
   const slug = product.asin || product.id;
+
+  const handleAddToCart = (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    
+    addItem({
+      id: product.id,
+      asin: product.asin || '',
+      title: product.title,
+      price: product.price,
+      image: imageUrl,
+    });
+    
+    setAddedToCart(true);
+    setTimeout(() => setAddedToCart(false), 2000);
+  };
 
   return (
     <div className="group bg-white rounded-2xl overflow-hidden border border-stone-100 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col">
@@ -76,8 +95,15 @@ export function ProductCard({ product }: ProductCardProps) {
           <span className="text-xl font-bold text-stone-900">
             {product.price.toFixed(2)} €
           </span>
-          <button className="p-2 bg-stone-900 text-white rounded-lg hover:bg-stone-800 transition-colors">
-            <ShoppingBag className="w-5 h-5" />
+          <button 
+            onClick={handleAddToCart}
+            className={`p-2 rounded-lg transition-colors ${
+              addedToCart 
+                ? "bg-green-500 text-white" 
+                : "bg-stone-900 text-white hover:bg-stone-800"
+            }`}
+          >
+            {addedToCart ? <Check className="w-5 h-5" /> : <ShoppingBag className="w-5 h-5" />}
           </button>
         </div>
       </div>

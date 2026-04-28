@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Search, ShoppingBag, Menu, X, Heart, User } from "lucide-react";
+import { useCart } from "@/lib/cart-context";
 
 const categories = [
   { name: "Baby Bodys", href: "#" },
@@ -15,6 +16,7 @@ const categories = [
 export function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const { totalItems } = useCart();
 
   return (
     <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-100">
@@ -79,17 +81,20 @@ export function Navbar() {
             </button>
 
             {/* Cart */}
-            <a
-              href="https://www.amazon.de/s?me=ALNLIBKLJPIS6"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 p-2 md:px-4 md:py-2 bg-stone-800 text-white rounded-full hover:bg-stone-700 transition-colors"
+            <Link
+              href="/warenkorb"
+              className="relative flex items-center gap-2 p-2 md:px-4 md:py-2 bg-stone-800 text-white rounded-full hover:bg-stone-700 transition-colors"
             >
               <ShoppingBag className="w-5 h-5" />
               <span className="hidden md:inline text-sm font-medium">
-                Amazon Shop
+                Warenkorb
               </span>
-            </a>
+              {totalItems > 0 && (
+                <span className="absolute -top-1 -right-1 w-5 h-5 bg-rose-500 text-white text-xs font-bold rounded-full flex items-center justify-center">
+                  {totalItems > 9 ? '9+' : totalItems}
+                </span>
+              )}
+            </Link>
           </div>
         </div>
       </div>

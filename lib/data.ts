@@ -24,3 +24,18 @@ export async function getProductSlugs() {
   })
   return products.map(p => p.asin).filter(Boolean)
 }
+
+export async function getProductVariants(parentAsin: string | null) {
+  if (!parentAsin) return []
+  
+  return await prisma.product.findMany({
+    where: {
+      OR: [
+        { asin: parentAsin },
+        { parentAsin: parentAsin }
+      ],
+      isActive: true
+    },
+    orderBy: { price: 'asc' }
+  })
+}

@@ -1,10 +1,12 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { Star, ArrowLeft, Truck, Package, Heart, Check } from "lucide-react";
+import { Star, ArrowLeft, Truck, Package, Check } from "lucide-react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { getProductBySlug, getProductSlugs } from "@/lib/data";
+import { ProductActions } from "@/components/product-actions";
+import { VariantSelectorWrapper } from "@/components/variant-selector-wrapper";
+import { getProductBySlug, getProductSlugs, getProductVariants } from "@/lib/data";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -43,9 +45,29 @@ export default async function ProductPage({ params }: Props) {
     notFound();
   }
 
+  // Get variants if this is a parent product
+  const variants = await getProductVariants(product.asin || product.id);
+  const hasVariants = variants.length > 1;
+
   // Parse images
   const images = product.images ? JSON.parse(product.images) : [];
   const imageUrl = images[0] || '/placeholder.png';
+
+  // Extract variant options
+  const colors: string[] = [];
+  const sizes: string[] = [];
+  
+  if (hasVariants) {
+    variants.forEach(v => {
+      if (v.variantData) {
+        try {
+          const data = JSON.parse(v.variantData);
+          if (data.color && !colors.includes(data.color)) colors.push(data.color);
+          if (data.size && !sizes.includes(data.size)) sizes.push(data.size);
+        } catch (e) {}
+      }
+    });
+  }
 
   return (
     <div className="min-h-screen bg-stone-50">
@@ -109,7 +131,21 @@ export default async function ProductPage({ params }: Props) {
                     <span className="text-3xl font-bold text-stone-900">
                       {product.price.toFixed(2)} €
                     </span>
+                    {hasVariants && (
+                      <span className="text-stone-500 ml-2">
+                        (ab {Math.min(...variants.map(v => v.price)).toFixed(2)} €)
+                      </span>
+                    )}
                   </div>
+
+                  {/* Variant Selector */}
+                  {hasVariants && (
+                    <VariantSelectorWrapper 
+                      variants={variants}
+                      colors={colors}
+                      sizes={sizes}
+                    />
+                  )}
 
                   {/* Description */}
                   <p className="text-stone-600 mb-6 leading-relaxed">
@@ -134,13 +170,8 @@ export default async function ProductPage({ params }: Props) {
                 </div>
 
                 {/* Actions */}
-                <div className="flex flex-col sm:flex-row gap-4 pt-6 border-t border-stone-200">
-                  <button className="flex-1 bg-stone-900 text-white px-8 py-4 rounded-xl font-semibold hover:bg-stone-800 transition-colors flex items-center justify-center gap-2">
-                    Jetzt kaufen
-                  </button>
-                  <button className="p-4 border-2 border-stone-200 rounded-xl hover:border-stone-400 transition-colors">
-                    <Heart className="w-6 h-6 text-stone-600" />
-                  </button>
+                <div className="pt-6 border-t border-stone-200">
+                  <ProductActions product={product} />
                 </div>
 
                 {/* Stock */}

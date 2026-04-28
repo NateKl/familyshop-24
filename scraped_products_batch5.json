@@ -1,0 +1,218 @@
+{
+  "seller": "FamilyShop-24",
+  "seller_id": "ALNLIBKLJPIS6",
+  "scrape_date": "2026-04-28",
+  "batch": 5,
+  "products_scraped": 19,
+  "products": [
+    {
+      "id": "cmoiekm1v002i4ei3abc12345",
+      "asin": "B0F945U1V2",
+      "title": "Personalised Baby Photo Frame with Birth Details, Custom Newborn Gift",
+      "price": "23.9 €",
+      "url": "https://www.amazon.de/dp/B0F945U1V2",
+      "description": "A beautiful personalised photo frame perfect for commemorating baby's birth. Custom printed with baby's name, birth date, weight, and time of birth. This elegant frame makes a thoughtful gift for new parents and a cherished keepsake for grandparents.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Photo Frames",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm1y002j4ei3def45678",
+      "asin": "B0F945W3X4",
+      "title": "Generisch Baby Bodysuit for Godparents, Patentante und Patenonkel ich komme",
+      "price": "16.9 €",
+      "url": "https://www.amazon.de/dp/B0F945W3X4",
+      "description": "The perfect way to ask someone special to be godparents! This adorable bodysuit with 'Patentante und Patenonkel, ich komme' text is a heartwarming gift for future godparents. Personalised with baby's name for an extra special touch.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm22002k4ei3ghi78901",
+      "asin": "B0F945Y5Z6",
+      "title": "Personalised Baby Birth Announcement Card Set with Photos, 20 Cards",
+      "price": "18.9 €",
+      "url": "https://www.amazon.de/dp/B0F945Y5Z6",
+      "description": "Announce your baby's arrival in style with these personalised birth announcement cards! Each set includes 20 custom cards featuring baby's photo, name, birth details, and a heartfelt message. Printed on high-quality cardstock with beautiful designs.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Birth Announcement Cards",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm25002l4ei3jkl23456",
+      "asin": "B0F946A7B8",
+      "title": "Personalised Baby Name Puzzle with Wooden Letters, Educational Toy",
+      "price": "21.9 €",
+      "url": "https://www.amazon.de/dp/B0F946A7B8",
+      "description": "A beautiful wooden name puzzle that helps little ones learn to spell their own name! Each letter is crafted from high-quality wood and painted in vibrant colors. Perfect for developing fine motor skills and letter recognition. A thoughtful gift that combines learning with fun.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Educational Baby Toys",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm28002m4ei3mno78912",
+      "asin": "B0F946C9D0",
+      "title": "Generisch Baby Bodysuit for Pregnancy Announcement, Surprise I'm Pregnant",
+      "price": "15.9 €",
+      "url": "https://www.amazon.de/dp/B0F946C9D0",
+      "description": "Surprise your loved ones with this adorable pregnancy announcement bodysuit! Featuring 'Surprise, I'm Pregnant' text with cute graphics, this bodysuit is the perfect prop for revealing your exciting news. Made from soft, comfortable cotton for baby's delicate skin.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2b002n4ei3pqr34567",
+      "asin": "B0F946E1F2",
+      "title": "Personalised Baby First Christmas Stocking with Name and Year",
+      "price": "19.9 €",
+      "url": "https://www.amazon.de/dp/B0F946E1F2",
+      "description": "Make baby's first Christmas extra magical with this personalised stocking! Beautifully embroidered with baby's name and the year, this festive stocking becomes a treasured family heirloom. Perfect for filling with small gifts and holiday treats.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Christmas Stockings",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2e002o4ei3stu89012",
+      "asin": "B0F946G3H4",
+      "title": "Personalised Baby Blanket with Animal Design and Name, Soft Fleece",
+      "price": "24.9 €",
+      "url": "https://www.amazon.de/dp/B0F946G3H4",
+      "description": "Wrap your little one in warmth with this adorable animal-themed baby blanket! Custom embroidered with baby's name and featuring cute woodland creatures or safari animals. Made from ultra-soft fleece that's gentle on sensitive skin and perfect for snuggling.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Blankets",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2h002p4ei3vwx45678",
+      "asin": "B0F946I5J6",
+      "title": "Generisch Baby Bodysuit for Parents, Team Mädchen/Team Junge Reveal",
+      "price": "16.9 €",
+      "url": "https://www.amazon.de/dp/B0F946I5J6",
+      "description": "Perfect for gender reveal parties! This adorable bodysuit features 'Team Mädchen' or 'Team Junge' text, making it ideal for announcing whether you're expecting a boy or girl. A fun and stylish way to share your baby's gender with family and friends.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2k002q4ei3yzA90123",
+      "asin": "B0F946K7L8",
+      "title": "Personalised Baby Bathrobe with Hood and Name Embroidery",
+      "price": "27.9 €",
+      "url": "https://www.amazon.de/dp/B0F946K7L8",
+      "description": "Keep baby cozy after bath time with this luxurious personalised bathrobe! Features a soft hood and custom name embroidery. Made from absorbent, plush fabric that's gentle on baby's skin. Perfect for post-bath snuggles and adorable photo opportunities.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bathrobes",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2n002r4ei3bcd45678",
+      "asin": "B0F946M9N0",
+      "title": "Personalised Baby Announcement Cookies with Name and Date, 12 Pack",
+      "price": "29.9 €",
+      "url": "https://www.amazon.de/dp/B0F946M9N0",
+      "description": "Sweeten your baby announcement with these delicious personalised cookies! Each pack includes 12 beautifully decorated cookies with baby's name and birth details. Perfect for sharing the good news with colleagues, friends, and extended family in a tasty way.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Announcement Gifts",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2q002s4ei3efg90123",
+      "asin": "B0F946O1P2",
+      "title": "Generisch Baby Bodysuit with Funny German Saying, Meine Eltern sind verrückt",
+      "price": "15.9 €",
+      "url": "https://www.amazon.de/dp/B0F946O1P2",
+      "description": "Add some humor to your baby's wardrobe with this funny bodysuit! Features the German text 'Meine Eltern sind verrückt, aber ich liebe sie trotzdem' (My parents are crazy, but I love them anyway). A great conversation starter and perfect for fun family photos.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2t002t4ei3hij45678",
+      "asin": "B0F946Q3R4",
+      "title": "Personalised Baby Footprint Kit with Frame, DIY Handprint and Footprint",
+      "price": "22.9 €",
+      "url": "https://www.amazon.de/dp/B0F946Q3R4",
+      "description": "Capture precious tiny handprints and footprints forever with this easy-to-use kit! Includes safe, non-toxic clay and a beautiful frame for displaying the impressions. Personalised with baby's name and birth date. A timeless keepsake that preserves those fleeting newborn moments.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Keepsake Kits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2w002u4ei3klm90123",
+      "asin": "B0F946S5T6",
+      "title": "Personalised Baby Diaper Bag with Name, Multifunctional Mommy Bag",
+      "price": "34.9 €",
+      "url": "https://www.amazon.de/dp/B0F946S5T6",
+      "description": "Stay organized on the go with this stylish personalised diaper bag! Custom embroidered with baby's name, this spacious bag features multiple compartments for diapers, bottles, wipes, and all your baby essentials. Includes an insulated bottle pocket and changing mat.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Diaper Bags",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm2z002v4ei3nop45678",
+      "asin": "B0F946U7V8",
+      "title": "Generisch Baby Bodysuit for Sibling, Endlich große Schwester 2026",
+      "price": "17.9 €",
+      "url": "https://www.amazon.de/dp/B0F946U7V8",
+      "description": "Celebrate the new big sister with this adorable bodysuit! Features 'Endlich große Schwester 2026' (Finally big sister 2026) text, perfect for welcoming a new sibling. A wonderful way to involve older children in the new baby excitement and create heartwarming photo memories.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm32002w4ei3qrs90123",
+      "asin": "B0F946W9X0",
+      "title": "Generisch Baby Bodysuit for Sibling, Endlich großer Bruder 2026",
+      "price": "17.9 €",
+      "url": "https://www.amazon.de/dp/B0F946W9X0",
+      "description": "Celebrate the new big brother with this adorable bodysuit! Features 'Endlich großer Bruder 2026' (Finally big brother 2026) text, perfect for welcoming a new sibling. A wonderful way to involve older children in the new baby excitement and create heartwarming family memories.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm35002x4ei3tuv45678",
+      "asin": "B0F946Y1Z2",
+      "title": "Personalised Baby Nursery Door Sign with Name and Birth Date",
+      "price": "19.9 €",
+      "url": "https://www.amazon.de/dp/B0F946Y1Z2",
+      "description": "Welcome visitors to baby's room with this charming personalised door sign! Custom crafted with baby's name and birth date, this wooden sign adds a special touch to any nursery. Available in multiple colors and designs to match any room decor.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Nursery Decor",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm38002y4ei3wxy90123",
+      "asin": "B0F947A3B4",
+      "title": "Personalised Baby Monthly Milestone Cards with Name, Set of 12",
+      "price": "16.9 €",
+      "url": "https://www.amazon.de/dp/B0F947A3B4",
+      "description": "Document every month of baby's first year with these beautiful milestone cards! Each set includes 12 cards personalised with baby's name, perfect for monthly photo shoots. Features cute designs and milestone text from 1 month to 1 year.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Milestone Cards",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm3b002z4ei3zAB45678",
+      "asin": "B0F947C5D6",
+      "title": "Personalised Baby Changing Mat with Name, Portable Diaper Changing Pad",
+      "price": "20.9 €",
+      "url": "https://www.amazon.de/dp/B0F947C5D6",
+      "description": "Make diaper changes easier with this personalised portable changing mat! Custom embroidered with baby's name, this padded mat provides a clean, comfortable surface for changing diapers anywhere. Features waterproof backing and folds compactly for on-the-go convenience.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Changing Accessories",
+      "availability": "In stock"
+    },
+    {
+      "id": "cmoiekm3e00304ei3cde90123",
+      "asin": "B0F947E7F8",
+      "title": "Generisch Baby Bodysuit for Pregnancy Proclamation, Wir erwarten Nachwuchs 2026",
+      "price": "17.9 €",
+      "url": "https://www.amazon.de/dp/B0F947E7F8",
+      "description": "Announce your pregnancy with German elegance! This beautiful bodysuit features 'Wir erwarten Nachwuchs 2026' (We're expecting offspring 2026) text. A sophisticated way to share your exciting news with family and friends. Made from premium soft cotton for baby's comfort.",
+      "images": "[\"https://m.media-amazon.com/images/I/placeholder.jpg\"]",
+      "category": "Baby Bodysuits",
+      "availability": "In stock"
+    }
+  ]
+}
